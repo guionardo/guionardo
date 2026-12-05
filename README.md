@@ -35,7 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/6e6cf72c9a775e3a84676ec4a1feea5b68baeb1b" title="Guionardo Furlan @ 2026-12-04 13:18:19+00:00"><small>6e6cf72c</small></a><pre>ci: cache golangci-lint and update actions to node24<br><br>- install golangci-lint once through the action (cached) and reuse it for fmt and lint<br>- bump checkout/setup-go/golangci-lint-action to node24 releases<br>- keep the Go module cache with an explicit go.sum dependency path</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
+| [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
 | [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/5c1d8f800982bc279bb9583a027f9bec386b4ef5" title="Guionardo Furlan @ 2026-12-04 10:45:28+00:00"><small>5c1d8f80</small></a><pre>Merge pull request #26 from guionardo/test/firecrawl-fixture-evidence<br><br>test(firecrawl): record public controls and constrain fixture origins</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, Go, HCL, Jinja, HTML, Dockerfile, JavaScript
 | [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/1311a5d47891791eecdfa978eb8ef38d46eb923b" title="Guionardo Furlan @ 2026-12-03 16:53:33+00:00"><small>1311a5d4</small></a><pre>Merge pull request #17 from guionardo/content/ai-agent-security-review<br><br>docs(blog): clarify AI agent security and evidence limitations</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/c0274a97e55b3e60e9435e909ab69e7de76619a6" title="Guionardo Furlan @ 2026-12-01 01:04:20+00:00"><small>c0274a97</small></a><pre>fix(cache): harden concurrent expiration and key coalescing (#57)<br><br>* fix(cache): harden concurrent expiration and key coalescing<br><br>* docs: document cache concurrency fixes</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 28 | 1685635 | guionardo/go (437624) |
+| Go | 28 | 1726617 | guionardo/go (437624) |
 | Python | 25 | 956359 | guionardo/hbsis_kb (301978) |
 | JavaScript | 29 | 783299 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -61,7 +61,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | CSS | 11 | 432443 | guionardo/GitTrainingWall (305777) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
 | Astro | 1 | 78855 | guionardo/guionardofurlan.com.br (78855) |
-| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 295563 | None (0) |
+| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 295793 | None (0) |
 
 
 ---
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-04T13:18:58.864272+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-05T07:10:41.446563+00:00 UTC*
