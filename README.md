@@ -35,16 +35,16 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
+| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/766043c3ac61ac3fa7d7deab753424294a5c086f" title="Guionardo Furlan @ 2026-12-16 20:52:54+00:00"><small>766043c3</small></a><pre>Merge pull request #30 from guionardo/feat/ai-omniroute-phase-2<br><br>feat(ai): OmniRoute com Redis, Secret SOPS e catálogo do roteador (Fase 2)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, Go, HTML, HCL, Jinja, Dockerfile, JavaScript
+| [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
 | [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/f6120805dd1fe7beb4a2ce57bbd0532a4a4ede48" title="Guionardo Furlan @ 2026-12-08 11:14:36+00:00"><small>f6120805</small></a><pre>docs(blog): explain large table charset conversions</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
-| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/5c1d8f800982bc279bb9583a027f9bec386b4ef5" title="Guionardo Furlan @ 2026-12-04 10:45:28+00:00"><small>5c1d8f80</small></a><pre>Merge pull request #26 from guionardo/test/firecrawl-fixture-evidence<br><br>test(firecrawl): record public controls and constrain fixture origins</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, Go, HCL, Jinja, HTML, Dockerfile, JavaScript
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/c0274a97e55b3e60e9435e909ab69e7de76619a6" title="Guionardo Furlan @ 2026-12-01 01:04:20+00:00"><small>c0274a97</small></a><pre>fix(cache): harden concurrent expiration and key coalescing (#57)<br><br>* fix(cache): harden concurrent expiration and key coalescing<br><br>* docs: document cache concurrency fixes</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🚀 Recently Active">🚀</span>|C#
 | [devcontainer-templates](https://github.com/guionardo/devcontainer-templates) | Reusable VS Code Dev Container templates for PHP 5.1.6, 5.4, and 8.5, with Apache, Xdebug, GHCR distribution, and verified breakpoint examples. | <span><a href="https://api.github.com/repos/guionardo/devcontainer-templates/git/commits/90a953562e5ca8dd04178ae4184e29a2bfabb1aa" title="Guionardo @ 2026-11-04 21:00:51+00:00"><small>90a95356</small></a><pre>release: consolidate PHP Dev Container templates v1.0.0</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|JavaScript, Shell, Dockerfile, PHP
 | [decision-stack](https://github.com/guionardo/decision-stack) | No description | <span><a href="https://api.github.com/repos/guionardo/decision-stack/git/commits/cc8fe9a1ac1eb7de19898af653a5d8cf1720e363" title="Guionardo Furlan @ 2026-10-23 14:49:19+00:00"><small>cc8fe9a1</small></a><pre>CI: baseUrl via quartz.config.ts (flag --base não existe)</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
 | [git-purge-branches](https://github.com/guionardo/git-purge-branches) | git tool to remove merged and deleted on remote branches | <span><a href="https://api.github.com/repos/guionardo/git-purge-branches/git/commits/f30c4ff2ae46604f681e5e462331e72f2f4f7402" title="Guionardo Furlan @ 2026-10-14 12:06:14+00:00"><small>f30c4ff2</small></a><pre>Initial commit</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
 | [gs-secrets](https://github.com/guionardo/gs-secrets) | Poor-man's secret vault: a single-file CLI to store and retrieve API keys, passwords, and other secrets in an AES-256-GCM encrypted local vault.  No cloud, no daemon, no dependencies beyond the Go standard library. Secrets expire on demand with a TTL. | <span><a href="https://api.github.com/repos/guionardo/gs-secrets/git/commits/33d22f3e942852cd7691c3be82f4fdfd78209f2f" title="Guionardo Furlan @ 2026-10-03 07:23:23+00:00"><small>33d22f3e</small></a><pre>chore: formalize changelog for v0.5.1</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|Go, JavaScript, PowerShell, Makefile
-| [homebrew-tap](https://github.com/guionardo/homebrew-tap) | No description | <span>No commits</span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
 
 <img src="languages_bar.svg"/>
 
@@ -53,15 +53,15 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
 | Go | 28 | 1726617 | guionardo/go (437624) |
-| Python | 25 | 956359 | guionardo/hbsis_kb (301978) |
+| Python | 26 | 1002246 | guionardo/hbsis_kb (301978) |
 | JavaScript | 29 | 783299 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
-| HTML | 21 | 439574 | guionardo/ambevtech-csharp (234849) |
-| Shell | 19 | 433606 | guionardo/guiosoft-k3s-lab (297940) |
-| CSS | 11 | 432443 | guionardo/GitTrainingWall (305777) |
+| HTML | 21 | 447123 | guionardo/ambevtech-csharp (234849) |
+| Shell | 19 | 440157 | guionardo/guiosoft-k3s-lab (304491) |
+| CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
 | Astro | 1 | 78855 | guionardo/guionardofurlan.com.br (78855) |
-| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 295793 | None (0) |
+| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 309740 | None (0) |
 
 
 ---
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-16T05:48:41.110732+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-16T20:56:49.664360+00:00 UTC*
