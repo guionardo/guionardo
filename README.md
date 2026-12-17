@@ -35,9 +35,9 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/766043c3ac61ac3fa7d7deab753424294a5c086f" title="Guionardo Furlan @ 2026-12-16 20:52:54+00:00"><small>766043c3</small></a><pre>Merge pull request #30 from guionardo/feat/ai-omniroute-phase-2<br><br>feat(ai): OmniRoute com Redis, Secret SOPS e catálogo do roteador (Fase 2)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, Go, HTML, HCL, Jinja, Dockerfile, JavaScript
+| [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/e747c39427e3e5974bd944cf978df9069909e660" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>e747c394</small></a><pre>post(blog): publicar serviços de IA privados no K3s (PT/EN/ES)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
+| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/f1c56bd284372fb4152efed50109ee0e98e99663" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>f1c56bd2</small></a><pre>docs(articles): publicar serviços de IA privados no K3s (parte 10)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, HTML, Go, HCL, Jinja, Dockerfile, JavaScript
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
-| [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/f6120805dd1fe7beb4a2ce57bbd0532a4a4ede48" title="Guionardo Furlan @ 2026-12-08 11:14:36+00:00"><small>f6120805</small></a><pre>docs(blog): explain large table charset conversions</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/c0274a97e55b3e60e9435e909ab69e7de76619a6" title="Guionardo Furlan @ 2026-12-01 01:04:20+00:00"><small>c0274a97</small></a><pre>fix(cache): harden concurrent expiration and key coalescing (#57)<br><br>* fix(cache): harden concurrent expiration and key coalescing<br><br>* docs: document cache concurrency fixes</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🚀 Recently Active">🚀</span>|C#
@@ -53,15 +53,15 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
 | Go | 28 | 1726617 | guionardo/go (437624) |
-| Python | 26 | 1002246 | guionardo/hbsis_kb (301978) |
+| Python | 26 | 1019834 | guionardo/hbsis_kb (301978) |
 | JavaScript | 29 | 783299 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
-| HTML | 21 | 447123 | guionardo/ambevtech-csharp (234849) |
-| Shell | 19 | 440157 | guionardo/guiosoft-k3s-lab (304491) |
+| Shell | 19 | 462897 | guionardo/guiosoft-k3s-lab (327231) |
+| HTML | 21 | 461347 | guionardo/ambevtech-csharp (234849) |
 | CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
 | Astro | 1 | 78855 | guionardo/guionardofurlan.com.br (78855) |
-| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 309740 | None (0) |
+| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 46 | 311944 | None (0) |
 
 
 ---
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-16T20:56:49.664360+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-17T05:28:40.587614+00:00 UTC*
