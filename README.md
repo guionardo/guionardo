@@ -35,7 +35,8 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/5fffbbbf3a367be5a2cac64d5e2b37007678a6eb" title="Guionardo Furlan @ 2026-12-18 02:03:26+00:00"><small>5fffbbbf</small></a><pre>Merge pull request #2 from guionardo/feat/config-validation<br><br>feat: validate deploy-agent.toml and setup.toml offline</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
+| [gs-secrets](https://github.com/guionardo/gs-secrets) | Poor-man's secret vault: a single-file CLI to store and retrieve API keys, passwords, and other secrets in an AES-256-GCM encrypted local vault.  No cloud, no daemon, no dependencies beyond the Go standard library. Secrets expire on demand with a TTL. | <span><a href="https://api.github.com/repos/guionardo/gs-secrets/git/commits/cf4c16ed74df6b6d72f1e0f277593af8fcbe61fb" title="Guionardo Furlan @ 2026-12-18 17:24:05+00:00"><small>cf4c16ed</small></a><pre>chore: formalize changelog for v0.6.0</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, JavaScript, PowerShell, Makefile
+| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/50644820623bd0719890c309c440274eeb8a66fd" title="Guionardo Furlan @ 2026-12-18 11:10:07+00:00"><small>50644820</small></a><pre>Merge pull request #3 from guionardo/feat/release-reconciliation<br><br>feat: reconcile pinned local release artifacts without activation</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/e747c39427e3e5974bd944cf978df9069909e660" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>e747c394</small></a><pre>post(blog): publicar serviços de IA privados no K3s (PT/EN/ES)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/f1c56bd284372fb4152efed50109ee0e98e99663" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>f1c56bd2</small></a><pre>docs(articles): publicar serviços de IA privados no K3s (parte 10)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, HTML, Go, HCL, Jinja, Dockerfile, JavaScript
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
@@ -44,7 +45,6 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🚀 Recently Active">🚀</span>|C#
 | [devcontainer-templates](https://github.com/guionardo/devcontainer-templates) | Reusable VS Code Dev Container templates for PHP 5.1.6, 5.4, and 8.5, with Apache, Xdebug, GHCR distribution, and verified breakpoint examples. | <span><a href="https://api.github.com/repos/guionardo/devcontainer-templates/git/commits/90a953562e5ca8dd04178ae4184e29a2bfabb1aa" title="Guionardo @ 2026-11-04 21:00:51+00:00"><small>90a95356</small></a><pre>release: consolidate PHP Dev Container templates v1.0.0</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|JavaScript, Shell, Dockerfile, PHP
 | [decision-stack](https://github.com/guionardo/decision-stack) | No description | <span><a href="https://api.github.com/repos/guionardo/decision-stack/git/commits/cc8fe9a1ac1eb7de19898af653a5d8cf1720e363" title="Guionardo Furlan @ 2026-10-23 14:49:19+00:00"><small>cc8fe9a1</small></a><pre>CI: baseUrl via quartz.config.ts (flag --base não existe)</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
-| [git-purge-branches](https://github.com/guionardo/git-purge-branches) | git tool to remove merged and deleted on remote branches | <span><a href="https://api.github.com/repos/guionardo/git-purge-branches/git/commits/f30c4ff2ae46604f681e5e462331e72f2f4f7402" title="Guionardo Furlan @ 2026-10-14 12:06:14+00:00"><small>f30c4ff2</small></a><pre>Initial commit</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
 
 <img src="languages_bar.svg"/>
 
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 29 | 1732110 | guionardo/go (437624) |
+| Go | 29 | 1803879 | guionardo/go (437624) |
 | Python | 26 | 1019834 | guionardo/hbsis_kb (301978) |
 | JavaScript | 28 | 770515 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -61,7 +61,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
 | Astro | 1 | 78855 | guionardo/guionardofurlan.com.br (78855) |
-| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 45 | 311938 | None (0) |
+| Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 45 | 312051 | None (0) |
 
 
 ---
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-18T04:53:49.789945+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-18T17:35:57.661411+00:00 UTC*
