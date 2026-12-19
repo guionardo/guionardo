@@ -42,7 +42,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
 | [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/c0274a97e55b3e60e9435e909ab69e7de76619a6" title="Guionardo Furlan @ 2026-12-01 01:04:20+00:00"><small>c0274a97</small></a><pre>fix(cache): harden concurrent expiration and key coalescing (#57)<br><br>* fix(cache): harden concurrent expiration and key coalescing<br><br>* docs: document cache concurrency fixes</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
-| [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🚀 Recently Active">🚀</span>|C#
+| [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|C#
 | [devcontainer-templates](https://github.com/guionardo/devcontainer-templates) | Reusable VS Code Dev Container templates for PHP 5.1.6, 5.4, and 8.5, with Apache, Xdebug, GHCR distribution, and verified breakpoint examples. | <span><a href="https://api.github.com/repos/guionardo/devcontainer-templates/git/commits/90a953562e5ca8dd04178ae4184e29a2bfabb1aa" title="Guionardo @ 2026-11-04 21:00:51+00:00"><small>90a95356</small></a><pre>release: consolidate PHP Dev Container templates v1.0.0</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|JavaScript, Shell, Dockerfile, PHP
 | [decision-stack](https://github.com/guionardo/decision-stack) | No description | <span><a href="https://api.github.com/repos/guionardo/decision-stack/git/commits/cc8fe9a1ac1eb7de19898af653a5d8cf1720e363" title="Guionardo Furlan @ 2026-10-23 14:49:19+00:00"><small>cc8fe9a1</small></a><pre>CI: baseUrl via quartz.config.ts (flag --base não existe)</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|N/A
 
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 29 | 1803879 | guionardo/go (437624) |
+| Go | 29 | 1805492 | guionardo/go (437624) |
 | Python | 26 | 1019834 | guionardo/hbsis_kb (301978) |
 | JavaScript | 28 | 770515 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-18T17:35:57.661411+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-19T04:45:39.174240+00:00 UTC*
