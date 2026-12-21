@@ -35,9 +35,9 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/8f4fb005cd8754b35210f9a38b477a1f27137074" title="Guionardo Furlan @ 2026-12-20 16:53:51+00:00"><small>8f4fb005</small></a><pre>Merge pull request #24 from guionardo/feat/python-uv-command-wrapper<br><br>feat: wrap python commands with uv run</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
+| [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/da96d6ce9f6f3401c35aab05792b41b1e883c69a" title="Guionardo Furlan @ 2026-12-21 00:29:45+00:00"><small>da96d6ce</small></a><pre>post(blog): publicar artigo do Roost (PT/EN/ES)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
+| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/897c375fabfa9c9500815b887dd53b90996730ce" title="Guionardo Furlan @ 2026-12-21 00:16:14+00:00"><small>897c375f</small></a><pre>Merge pull request #54 from guionardo/feat/configured-source-reconcile<br><br>feat: reconcile from configured source URL</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [gs-secrets](https://github.com/guionardo/gs-secrets) | Poor-man's secret vault: a single-file CLI to store and retrieve API keys, passwords, and other secrets in an AES-256-GCM encrypted local vault.  No cloud, no daemon, no dependencies beyond the Go standard library. Secrets expire on demand with a TTL. | <span><a href="https://api.github.com/repos/guionardo/gs-secrets/git/commits/cf4c16ed74df6b6d72f1e0f277593af8fcbe61fb" title="Guionardo Furlan @ 2026-12-18 17:24:05+00:00"><small>cf4c16ed</small></a><pre>chore: formalize changelog for v0.6.0</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, JavaScript, PowerShell, Makefile
-| [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/e747c39427e3e5974bd944cf978df9069909e660" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>e747c394</small></a><pre>post(blog): publicar serviços de IA privados no K3s (PT/EN/ES)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/f1c56bd284372fb4152efed50109ee0e98e99663" title="Guionardo Furlan @ 2026-12-17 04:16:57+00:00"><small>f1c56bd2</small></a><pre>docs(articles): publicar serviços de IA privados no K3s (parte 10)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, HTML, Go, HCL, Jinja, Dockerfile, JavaScript
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
 | [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 29 | 1873345 | guionardo/go (437624) |
+| Go | 29 | 1933638 | guionardo/go (437624) |
 | Python | 26 | 1019834 | guionardo/hbsis_kb (301978) |
 | JavaScript | 28 | 770515 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-20T17:06:27.936491+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-21T05:00:15.696086+00:00 UTC*
