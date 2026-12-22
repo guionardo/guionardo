@@ -35,8 +35,8 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/94c93d1034888b6f252b00d8d011832888053a38" title="Guionardo Furlan @ 2026-12-21 23:46:32+00:00"><small>94c93d10</small></a><pre>Merge pull request #74 from guionardo/feat/observability-endpoint-injection<br><br>feat: inject optional observability endpoint</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
-| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | No description | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/5b3f69524bb2bacc67adaa77699ac8dbc678c7b9" title="Guionardo Furlan @ 2026-12-21 11:07:29+00:00"><small>5b3f6952</small></a><pre>Merge pull request #45 from guionardo/feat/grafana-lan-ingress<br><br>feat(observability): expor Grafana na LAN em grafana.guiosoft.info</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, HTML, Go, HCL, Jinja, Dockerfile, JavaScript
+| [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/dfc9d61d9145ae402a893eabc927e43e207cfb16" title="Guionardo Furlan @ 2026-12-22 18:04:06+00:00"><small>dfc9d61d</small></a><pre>Merge pull request #106 from guionardo/feat/tui-candidate-authorization<br><br>feat: add candidate authorization actions to TUI</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
+| [guiosoft-k3s-lab](https://github.com/guionardo/guiosoft-k3s-lab) | Self-hosted K3s homelab and engineering record: GitOps, observability, private AI services, encrypted secrets, and tested backup/disaster recovery. | <span><a href="https://api.github.com/repos/guionardo/guiosoft-k3s-lab/git/commits/5b3f69524bb2bacc67adaa77699ac8dbc678c7b9" title="Guionardo Furlan @ 2026-12-21 11:07:29+00:00"><small>5b3f6952</small></a><pre>Merge pull request #45 from guionardo/feat/grafana-lan-ingress<br><br>feat(observability): expor Grafana na LAN em grafana.guiosoft.info</pre></span> | <span title="🚀 Recently Active">🚀</span>|Shell, Python, Makefile, HTML, Go, HCL, Jinja, Dockerfile, JavaScript
 | [guionardofurlan.com.br](https://github.com/guionardo/guionardofurlan.com.br) | No description | <span><a href="https://api.github.com/repos/guionardo/guionardofurlan.com.br/git/commits/da96d6ce9f6f3401c35aab05792b41b1e883c69a" title="Guionardo Furlan @ 2026-12-21 00:29:45+00:00"><small>da96d6ce</small></a><pre>post(blog): publicar artigo do Roost (PT/EN/ES)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Astro, JavaScript, HTML, TypeScript, Python, CSS, Shell, Makefile
 | [gs-secrets](https://github.com/guionardo/gs-secrets) | Poor-man's secret vault: a single-file CLI to store and retrieve API keys, passwords, and other secrets in an AES-256-GCM encrypted local vault.  No cloud, no daemon, no dependencies beyond the Go standard library. Secrets expire on demand with a TTL. | <span><a href="https://api.github.com/repos/guionardo/gs-secrets/git/commits/cf4c16ed74df6b6d72f1e0f277593af8fcbe61fb" title="Guionardo Furlan @ 2026-12-18 17:24:05+00:00"><small>cf4c16ed</small></a><pre>chore: formalize changelog for v0.6.0</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, JavaScript, PowerShell, Makefile
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 29 | 1979274 | guionardo/go (437624) |
+| Go | 29 | 2044974 | guionardo/go (437624) |
 | Python | 26 | 1019834 | guionardo/hbsis_kb (301978) |
 | JavaScript | 28 | 770515 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -73,4 +73,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-22T06:19:28.974782+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-22T19:01:34.349143+00:00 UTC*
