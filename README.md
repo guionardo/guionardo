@@ -35,6 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
+| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/d7644407e6c2b8b1f292991728f547d9c9742525" title="Guionardo Furlan @ 2026-12-29 19:33:26+00:00"><small>d7644407</small></a><pre>docs: define CHIRP CSV interoperability</pre></span> | <span title="🚀 Recently Active">🚀</span>|N/A
 | [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/1b80c6eaa6281b1895a411b294f70b827a19921c" title="Guionardo Furlan @ 2026-12-24 17:36:58+00:00"><small>1b80c6ea</small></a><pre>Merge pull request #141 from guionardo/test/managed-collector-qualification<br><br>test: qualify managed collector lifecycle</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/9d351e8f51730055d6e79c1bac9fd415b85e61a3" title="Guionardo Furlan @ 2026-12-23 16:56:47+00:00"><small>9d351e8f</small></a><pre>feat: add cross-platform process metrics package (#62)<br><br>* feat: add cross-platform process metrics package<br><br>* docs: document processmetrics package<br><br>* test: raise processmetrics coverage</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [deploy-agent-example](https://github.com/guionardo/deploy-agent-example) | Minimal example application for usage of deploy-agent | <span><a href="https://api.github.com/repos/guionardo/deploy-agent-example/git/commits/7d2106f22f5f429eb61b5ced3a20200ec91ec323791ea9576f96d76830e5ca05" title="Guionardo Furlan @ 2026-12-23 15:55:57+00:00"><small>7d2106f2</small></a><pre>Fix get_counter</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python
@@ -44,7 +45,6 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | [gs-secrets](https://github.com/guionardo/gs-secrets) | Poor-man's secret vault: a single-file CLI to store and retrieve API keys, passwords, and other secrets in an AES-256-GCM encrypted local vault.  No cloud, no daemon, no dependencies beyond the Go standard library. Secrets expire on demand with a TTL. | <span><a href="https://api.github.com/repos/guionardo/gs-secrets/git/commits/cf4c16ed74df6b6d72f1e0f277593af8fcbe61fb" title="Guionardo Furlan @ 2026-12-18 17:24:05+00:00"><small>cf4c16ed</small></a><pre>chore: formalize changelog for v0.6.0</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, JavaScript, PowerShell, Makefile
 | [book-as-code-template](https://github.com/guionardo/book-as-code-template) | A reproducible, AI-ready book-as-code template with AsciiDoc, Dev Containers and automated multi-format builds. | <span><a href="https://api.github.com/repos/guionardo/book-as-code-template/git/commits/8317cc528fe56be28998c19dac8e3e0c0db5cdbe" title="Guionardo Furlan @ 2026-12-16 13:12:58+00:00"><small>8317cc52</small></a><pre>Merge pull request #2 from guionardo/feature/editorial-engine<br><br>feat: implement accelerated editorial engine</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python, Makefile, Dockerfile, Ruby, CSS
 | [git-tools](https://github.com/guionardo/git-tools) | Git tools for development | <span><a href="https://api.github.com/repos/guionardo/git-tools/git/commits/8358dd78d6fe69b40bf6fb5c70d6fe4995015374" title="Guionardo Furlan @ 2026-12-04 14:38:57+00:00"><small>8358dd78</small></a><pre>ci(release): set release notes after publishing<br><br>GoReleaser's --release-notes left the body empty in CI; write the body with gh release edit instead.</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Makefile, Shell
-| [epharma-labs](https://github.com/guionardo/epharma-labs) | Projetos de laboratório para EPharma | <span><a href="https://api.github.com/repos/guionardo/epharma-labs/git/commits/e9b6943eb988c9f49e90ccc498574f34748a8529" title="Guionardo Furlan @ 2026-11-17 19:59:44+00:00"><small>e9b6943e</small></a><pre>Merge pull request #10 from guionardo/feature/parented-collection<br><br>feat: adiciona lib parentedcollection com herança de metadata</pre></span> | <span title="🦥 Active (more than a month)">🦥</span>|C#
 
 <img src="languages_bar.svg"/>
 
@@ -52,7 +52,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
-| Go | 30 | 2128239 | guionardo/go (442383) |
+| Go | 29 | 2113894 | guionardo/go (442383) |
 | Python | 27 | 1021185 | guionardo/hbsis_kb (301978) |
 | JavaScript | 26 | 744950 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -60,7 +60,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | HTML | 20 | 460639 | guionardo/ambevtech-csharp (234849) |
 | CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
-| Astro, Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 45 | 390906 | None (0) |
+| Astro, Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 44 | 389993 | None (0) |
 
 
 ---
@@ -73,4 +73,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-29T06:47:00.030094+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-29T19:48:41.804390+00:00 UTC*
