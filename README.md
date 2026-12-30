@@ -35,7 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/d7644407e6c2b8b1f292991728f547d9c9742525" title="Guionardo Furlan @ 2026-12-29 19:33:26+00:00"><small>d7644407</small></a><pre>docs: define CHIRP CSV interoperability</pre></span> | <span title="🚀 Recently Active">🚀</span>|N/A
+| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/a3b10801f454b85ae63a5ac499a1efba54e32846" title="Guionardo Furlan @ 2026-12-30 01:33:08+00:00"><small>a3b10801</small></a><pre>Add CI and tag-triggered APK release workflow (#15)<br><br>* Add CI and tag-triggered APK release workflow<br><br>Add pull-request CI and semantic tag release workflow that validates version tags, derives versionName/versionCode, tests and builds the APK, optionally signs with release keystore secrets or falls back to an installable debug-signed APK, and publishes a GitHub Release with SHA256SUMS. Document release tag, signing secret, and PR/branch protection workflow.<br><br>* Install Android platform 35 packages in CI</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Shell
 | [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/1b80c6eaa6281b1895a411b294f70b827a19921c" title="Guionardo Furlan @ 2026-12-24 17:36:58+00:00"><small>1b80c6ea</small></a><pre>Merge pull request #141 from guionardo/test/managed-collector-qualification<br><br>test: qualify managed collector lifecycle</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/9d351e8f51730055d6e79c1bac9fd415b85e61a3" title="Guionardo Furlan @ 2026-12-23 16:56:47+00:00"><small>9d351e8f</small></a><pre>feat: add cross-platform process metrics package (#62)<br><br>* feat: add cross-platform process metrics package<br><br>* docs: document processmetrics package<br><br>* test: raise processmetrics coverage</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [deploy-agent-example](https://github.com/guionardo/deploy-agent-example) | Minimal example application for usage of deploy-agent | <span><a href="https://api.github.com/repos/guionardo/deploy-agent-example/git/commits/7d2106f22f5f429eb61b5ced3a20200ec91ec323791ea9576f96d76830e5ca05" title="Guionardo Furlan @ 2026-12-23 15:55:57+00:00"><small>7d2106f2</small></a><pre>Fix get_counter</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python
@@ -56,9 +56,10 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | Python | 27 | 1021185 | guionardo/hbsis_kb (301978) |
 | JavaScript | 26 | 744950 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
-| Shell | 19 | 462897 | guionardo/guiosoft-k3s-lab (327231) |
+| Shell | 20 | 463010 | guionardo/guiosoft-k3s-lab (327231) |
 | HTML | 20 | 460639 | guionardo/ambevtech-csharp (234849) |
 | CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
+| Kotlin | 1 | 395799 | guionardo/ham-config (395799) |
 | Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
 | Astro, Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 44 | 389993 | None (0) |
 
@@ -73,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-29T19:48:41.804390+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-30T05:50:50.675301+00:00 UTC*
