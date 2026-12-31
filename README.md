@@ -35,7 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/7002eaa949ffa74c5503c5736cb9b6ea3261b1de" title="Guionardo Furlan @ 2026-12-31 00:48:12+00:00"><small>7002eaa9</small></a><pre>Build searchable channel list and contextual editor (#33)<br><br>* Build searchable channel list and contextual editor<br><br>Refs #20, #23<br><br>* Add channel editor validation screenshots<br><br>Refs #20, #23<br><br>* Harden channel input parsing and frequency bounds<br><br>Refs #20, #23<br><br>* Clear stale draft notices and tighten channel search<br><br>Refs #20, #23<br><br>* Add review-fix and manual channel validation evidence<br><br>Refs #20, #23</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
+| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/796208b1722d512766f97903e95f587e24f76860" title="Guionardo Furlan @ 2026-12-31 18:33:36+00:00"><small>796208b1</small></a><pre>Document independent review of Brazilian nominal G1 evidence (#44)<br><br>Refs #34<br><br>Refs #32</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
 | [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/1b80c6eaa6281b1895a411b294f70b827a19921c" title="Guionardo Furlan @ 2026-12-24 17:36:58+00:00"><small>1b80c6ea</small></a><pre>Merge pull request #141 from guionardo/test/managed-collector-qualification<br><br>test: qualify managed collector lifecycle</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/9d351e8f51730055d6e79c1bac9fd415b85e61a3" title="Guionardo Furlan @ 2026-12-23 16:56:47+00:00"><small>9d351e8f</small></a><pre>feat: add cross-platform process metrics package (#62)<br><br>* feat: add cross-platform process metrics package<br><br>* docs: document processmetrics package<br><br>* test: raise processmetrics coverage</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [deploy-agent-example](https://github.com/guionardo/deploy-agent-example) | Minimal example application for usage of deploy-agent | <span><a href="https://api.github.com/repos/guionardo/deploy-agent-example/git/commits/7d2106f22f5f429eb61b5ced3a20200ec91ec323791ea9576f96d76830e5ca05" title="Guionardo Furlan @ 2026-12-23 15:55:57+00:00"><small>7d2106f2</small></a><pre>Fix get_counter</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python
@@ -54,8 +54,8 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 |---|---|---|---|
 | Go | 29 | 2113894 | guionardo/go (442383) |
 | Python | 28 | 1043380 | guionardo/hbsis_kb (301978) |
+| Kotlin | 1 | 1008746 | guionardo/ham-config (1008746) |
 | JavaScript | 26 | 744950 | guionardo/ciclo (214652) |
-| Kotlin | 1 | 692537 | guionardo/ham-config (692537) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
 | Shell | 20 | 463086 | guionardo/guiosoft-k3s-lab (327231) |
 | HTML | 20 | 460639 | guionardo/ambevtech-csharp (234849) |
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2026-12-31T05:52:50.450126+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2026-12-31T19:42:54.718682+00:00 UTC*
