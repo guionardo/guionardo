@@ -35,7 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/877613e4fcffdab96ed34c022dd0380c2c0acb00" title="Guionardo Furlan @ 2026-12-31 22:52:41+00:00"><small>877613e4</small></a><pre>Skip Android setup and Gradle for documentation-only PRs (#54)<br><br>* ci: add conservative documentation diff classification (Refs #53)<br><br>* ci: add conservative documentation diff classification (Refs #53)<br><br>* ci: skip Android build for verified docs-only PRs (Refs #53)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
+| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/a670442836189624a8c7b8a2e4d73465b8e7797f" title="Guionardo Furlan @ 2027-01-01 13:09:35+00:00"><small>a6704428</small></a><pre>Modernize repeater assistant and radio settings (#55)<br><br>* Guide channel creation and edit driver-supported radio settings<br><br>Refs #24, #20<br><br>* Refresh the assistant confirmation action when entering review<br><br>Refs #24<br><br>* Block repeater review for out-of-band RX frequencies<br><br>Refs #24<br><br>* Route shifted and split TX errors to duplex in both channel flows<br><br>Refs #24<br><br>* Record repeater and radio settings qualification on Android API 26<br><br>Refs #24, #20</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
 | [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/1b80c6eaa6281b1895a411b294f70b827a19921c" title="Guionardo Furlan @ 2026-12-24 17:36:58+00:00"><small>1b80c6ea</small></a><pre>Merge pull request #141 from guionardo/test/managed-collector-qualification<br><br>test: qualify managed collector lifecycle</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/9d351e8f51730055d6e79c1bac9fd415b85e61a3" title="Guionardo Furlan @ 2026-12-23 16:56:47+00:00"><small>9d351e8f</small></a><pre>feat: add cross-platform process metrics package (#62)<br><br>* feat: add cross-platform process metrics package<br><br>* docs: document processmetrics package<br><br>* test: raise processmetrics coverage</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [deploy-agent-example](https://github.com/guionardo/deploy-agent-example) | Minimal example application for usage of deploy-agent | <span><a href="https://api.github.com/repos/guionardo/deploy-agent-example/git/commits/7d2106f22f5f429eb61b5ced3a20200ec91ec323791ea9576f96d76830e5ca05" title="Guionardo Furlan @ 2026-12-23 15:55:57+00:00"><small>7d2106f2</small></a><pre>Fix get_counter</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python
@@ -53,7 +53,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
 | Go | 29 | 2113894 | guionardo/go (442383) |
-| Kotlin | 1 | 1155751 | guionardo/ham-config (1155751) |
+| Kotlin | 1 | 1173057 | guionardo/ham-config (1173057) |
 | Python | 28 | 1051752 | guionardo/hbsis_kb (301978) |
 | JavaScript | 26 | 744950 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
@@ -74,4 +74,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2027-01-01T06:16:30.471817+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2027-01-01T19:41:07.694757+00:00 UTC*
