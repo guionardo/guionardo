@@ -35,7 +35,7 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 
 | Repository | Description | Last Commit | Status |Languages|
 |----|-----|----|---|---|
-| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/a67bba5d28834e9690379c1ae1cfa8b6e9c616ee" title="Guionardo Furlan @ 2027-01-01 20:30:58+00:00"><small>a67bba5d</small></a><pre>Improve backup history, protection, export and read deduplication (#25) (#59)<br><br>* Add backup history management, protection, export and read deduplication (#25)<br><br>* Support synthetic backup and locale scenarios in debug harness (#25)<br><br>* Align backup hint wording in English and pt-BR (#25)<br><br>* Keep delete confirmation readable in landscape layouts (#25)<br><br>* Widen backup delete confirmation for landscape readability (#25)<br><br>* Document #25 backup management evidence and screenshots<br><br>* Fail closed backup dedup without established unit identity (#25)<br><br>* Document fail-closed identity and sequence review fixes (#25)<br><br>* Select latest unit record before fingerprint verification (#25)<br><br>* Document latest-unit-first dedup correction (#25)</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
+| [ham-config](https://github.com/guionardo/ham-config) | Open source android app for configuring amateur radios over USB | <span><a href="https://api.github.com/repos/guionardo/ham-config/git/commits/0dc539e01f00af150b5e918c83cb0b7cba3fdd63" title="Guionardo Furlan @ 2027-01-02 15:57:01+00:00"><small>0dc539e0</small></a><pre>Preview CHIRP imports and review configuration changes before write (#61)<br><br>* Preview CHIRP imports and review configuration changes before writing<br><br>Refs #26, #20<br><br>* Record CSV review qualification and stabilize emulator checks<br><br>Refs #26, #20<br><br>* Surface CSV journal failures after closing the review<br><br>Refs #26, #20<br><br>* Record integrated CSV recovery checks and verify the visible channel count<br><br>Refs #26, #20</pre></span> | <span title="🚀 Recently Active">🚀</span>|Kotlin, Python, Shell
 | [deploy-agent](https://github.com/guionardo/deploy-agent) | A lightweight, cross-platform, pull-based deployment and application lifecycle agent for self-hosted environments. | <span><a href="https://api.github.com/repos/guionardo/deploy-agent/git/commits/1b80c6eaa6281b1895a411b294f70b827a19921c" title="Guionardo Furlan @ 2026-12-24 17:36:58+00:00"><small>1b80c6ea</small></a><pre>Merge pull request #141 from guionardo/test/managed-collector-qualification<br><br>test: qualify managed collector lifecycle</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go
 | [go](https://github.com/guionardo/go) | Golang tools, examples, and packages | <span><a href="https://api.github.com/repos/guionardo/go/git/commits/9d351e8f51730055d6e79c1bac9fd415b85e61a3" title="Guionardo Furlan @ 2026-12-23 16:56:47+00:00"><small>9d351e8f</small></a><pre>feat: add cross-platform process metrics package (#62)<br><br>* feat: add cross-platform process metrics package<br><br>* docs: document processmetrics package<br><br>* test: raise processmetrics coverage</pre></span> | <span title="🚀 Recently Active">🚀</span>|Go, Shell, Makefile
 | [deploy-agent-example](https://github.com/guionardo/deploy-agent-example) | Minimal example application for usage of deploy-agent | <span><a href="https://api.github.com/repos/guionardo/deploy-agent-example/git/commits/7d2106f22f5f429eb61b5ced3a20200ec91ec323791ea9576f96d76830e5ca05" title="Guionardo Furlan @ 2026-12-23 15:55:57+00:00"><small>7d2106f2</small></a><pre>Fix get_counter</pre></span> | <span title="🚀 Recently Active">🚀</span>|Python
@@ -53,15 +53,14 @@ I am Guionardo, a passionate software developer and open source enthusiast.
 | Language | Repositories | Total Bytes | Greater Repo |
 |---|---|---|---|
 | Go | 29 | 2113894 | guionardo/go (442383) |
-| Kotlin | 1 | 1267386 | guionardo/ham-config (1267386) |
-| Python | 28 | 1051752 | guionardo/hbsis_kb (301978) |
+| Kotlin | 1 | 1519594 | guionardo/ham-config (1519594) |
+| Python | 28 | 1056197 | guionardo/hbsis_kb (301978) |
 | JavaScript | 26 | 744950 | guionardo/ciclo (214652) |
 | C# | 16 | 567426 | guionardo/gs-loader (212556) |
 | Shell | 20 | 463086 | guionardo/guiosoft-k3s-lab (327231) |
 | HTML | 20 | 460639 | guionardo/ambevtech-csharp (234849) |
 | CSS | 12 | 432784 | guionardo/GitTrainingWall (305777) |
-| Vue | 11 | 161107 | escoteirando/escoteirando_fastapi (54948) |
-| Astro, Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, xBase | 44 | 389993 | None (0) |
+| Astro, Batchfile, C, C++, Dockerfile, Elm, HCL, Java, Jinja, Jupyter Notebook, MDX, Makefile, Mako, PHP, Pascal, Perl, PowerShell, PureBasic, Ruby, SCSS, TypeScript, Vue, xBase | 45 | 551100 | None (0) |
 
 
 ---
@@ -74,4 +73,4 @@ Could not fetch a joke at this time.
 
 ---
 
-*Generated with [Guionardo's README Generator] @ 2027-01-02T05:42:46.134799+00:00 UTC*
+*Generated with [Guionardo's README Generator] @ 2027-01-02T18:06:25.437595+00:00 UTC*
